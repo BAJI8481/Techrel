@@ -1,0 +1,8 @@
+
+ID           : 3
+Name         : mb
+Basic Salary : 80000.00
+HRA          : 5.00
+DA           : 3.00
+Tax          : 15.00
+Total Salary : 74400.00
